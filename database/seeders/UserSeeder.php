@@ -18,7 +18,7 @@ class UserSeeder extends Seeder
         DB::table('users')->insert([
             'name' => 'Profesor Demo', 
             'email' => 'profesor@local.test',
-            'password' => Has::make('password'), 
+            'password' => Hash::make('password'), 
             'created_at' => Carbon::now(),
             'updated_at' => Carbon::now()
         ]);

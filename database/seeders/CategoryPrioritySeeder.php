@@ -15,15 +15,15 @@ class CategoryPrioritySeeder extends Seeder
     public function run(): void
     {
         DB::table('categories')->insert([
-            ['name' => 'Trabajo', 'color'=> '#0f62fe', 'created_at' => Carbon::now],
-            ['name' => 'Personal', 'color'=> '#00b24b', 'created_at' => Carbon::now],
-            ['name' => 'Estudio', 'color'=> '#ffb020', 'created_at' => Carbon::now]
+            ['name' => 'Trabajo', 'color'=> '#0f62fe', 'created_at' => Carbon::now()],
+            ['name' => 'Personal', 'color'=> '#00b24b', 'created_at' => Carbon::now()],
+            ['name' => 'Estudio', 'color'=> '#ffb020', 'created_at' => Carbon::now()]
         ]);
 
         DB::table('priorities')->insert([
-            ['name' => 'Baja', 'level'=> 1, 'created_at' => Carbon::now],
-            ['name' => 'Media', 'level'=> 2, 'created_at' => Carbon::now],
-            ['name' => 'Alta', 'level'=> 3, 'created_at' => Carbon::now]
+            ['name' => 'Baja', 'level'=> 1, 'created_at' => Carbon::now()],
+            ['name' => 'Media', 'level'=> 2, 'created_at' => Carbon::now()],
+            ['name' => 'Alta', 'level'=> 3, 'created_at' => Carbon::now()]
         ]);
     }
 }
